@@ -109,16 +109,10 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jmideal.cn/en-mobile.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <loc>https://www.jmideal.cn/landed-cost-calculator.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://www.jmideal.cn/fr-mobile.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jmideal.cn/privacy.html</loc>
